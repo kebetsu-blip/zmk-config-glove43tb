@@ -73,7 +73,6 @@
         evt-type = <INPUT_EV_REL>;
         x-input-code = <INPUT_REL_Y>;
         y-input-code = <INPUT_REL_X>;
-        invert-y;     // マウス操作のY軸を反転
         cpi = <800>;  // マウス感度
     };
 };
